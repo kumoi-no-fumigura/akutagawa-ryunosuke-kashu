@@ -1,0 +1,1356 @@
+{
+ "work": "芥川竜之介歌集",
+ "work_id": "akutagawa-kashu",
+ "repo": "kumoi-no-fumigura/akutagawa-ryunosuke-kashu",
+ "yomi": "あくたがわりゅうのすけかしゅう",
+ "category": "近代歌集",
+ "kind": "kashu",
+ "description": {
+  "kind": "近代歌集",
+  "era": "大正時代",
+  "author": "芥川竜之介",
+  "desc": "芥川竜之介の短歌・旋頭歌などを収める。"
+ },
+ "editions": [
+  {
+   "pid": "aozora",
+   "title": "芥川龍之介全集　第一巻",
+   "editor": "入力: もりみつじゅんじ、校正: 本木まゆみ",
+   "series": "青空文庫",
+   "publisher": "岩波書店",
+   "year": 1995,
+   "pages": "",
+   "url": "https://www.aozora.gr.jp/cards/000879/card178.html"
+  }
+ ],
+ "status": "未校正",
+ "license": {
+  "text": "CC0 1.0"
+ },
+ "translation": null,
+ "blocks": [
+  {
+   "id": "akutagawa-kashu-000001",
+   "pid": "aozora",
+   "pages": [],
+   "no": null,
+   "maki": "",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "目次",
+   "sachu": "",
+   "poems": [],
+   "jo": true
+  },
+  {
+   "id": "akutagawa-kashu-000002",
+   "pid": "aozora",
+   "pages": [],
+   "no": null,
+   "maki": "",
+   "bu": "",
+   "dai": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "紫天鵞絨／桐／薔薇／客中恋／若人／砂上遅日",
+   "sachu": "",
+   "poems": [],
+   "jo": true
+  },
+  {
+   "id": "akutagawa-kashu-000003",
+   "pid": "aozora",
+   "pages": [],
+   "no": 1,
+   "maki": "",
+   "bu": "",
+   "dai": "紫天鵞絨",
+   "kotobagaki": "",
+   "author": "",
+   "text": "やはらかく深紫の天鵞絨をなづる心地か春の暮れゆく",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "天鵞絨",
+     "r": "ビロウド"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000004",
+   "pid": "aozora",
+   "pages": [],
+   "no": 2,
+   "maki": "",
+   "bu": "",
+   "dai": "紫天鵞絨",
+   "kotobagaki": "",
+   "author": "",
+   "text": "いそいそと燕もまへりあたゝかく郵便馬車をぬらす春雨",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000005",
+   "pid": "aozora",
+   "pages": [],
+   "no": 3,
+   "maki": "",
+   "bu": "",
+   "dai": "紫天鵞絨",
+   "kotobagaki": "",
+   "author": "",
+   "text": "ほの赤く岐阜提灯もともりけり「二つ巴」の春の夕ぐれ",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000006",
+   "pid": "aozora",
+   "pages": [],
+   "no": null,
+   "maki": "",
+   "bu": "",
+   "dai": "紫天鵞絨",
+   "kotobagaki": "",
+   "author": "",
+   "text": "（明治座三月狂言）",
+   "sachu": "",
+   "poems": [],
+   "jo": true
+  },
+  {
+   "id": "akutagawa-kashu-000007",
+   "pid": "aozora",
+   "pages": [],
+   "no": 4,
+   "maki": "",
+   "bu": "",
+   "dai": "紫天鵞絨",
+   "kotobagaki": "",
+   "author": "",
+   "text": "戯奴の紅き上衣に埃の香かすかにしみて春はくれにけり",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "戯奴",
+     "r": "ジヨーカー"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000008",
+   "pid": "aozora",
+   "pages": [],
+   "no": 5,
+   "maki": "",
+   "bu": "",
+   "dai": "紫天鵞絨",
+   "kotobagaki": "",
+   "author": "",
+   "text": "なやましく春は暮れゆく踊り子の金紗の裾に春は暮れゆく",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000009",
+   "pid": "aozora",
+   "pages": [],
+   "no": 6,
+   "maki": "",
+   "bu": "",
+   "dai": "紫天鵞絨",
+   "kotobagaki": "",
+   "author": "",
+   "text": "春漏の水のひゞきかあるはまた舞姫のうつとほき鼓か",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000010",
+   "pid": "aozora",
+   "pages": [],
+   "no": null,
+   "maki": "",
+   "bu": "",
+   "dai": "紫天鵞絨",
+   "kotobagaki": "",
+   "author": "",
+   "text": "（京都旅情）",
+   "sachu": "",
+   "poems": [],
+   "jo": true
+  },
+  {
+   "id": "akutagawa-kashu-000011",
+   "pid": "aozora",
+   "pages": [],
+   "no": 7,
+   "maki": "",
+   "bu": "",
+   "dai": "紫天鵞絨",
+   "kotobagaki": "",
+   "author": "",
+   "text": "片恋のわが世さみしくヒヤシンスうすむらさきににほひそめけり",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000012",
+   "pid": "aozora",
+   "pages": [],
+   "no": 8,
+   "maki": "",
+   "bu": "",
+   "dai": "紫天鵞絨",
+   "kotobagaki": "",
+   "author": "",
+   "text": "恋すればうら若ければかばかりに薔薇の香にもなみだするらむ",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "薔薇",
+     "r": "さうび"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000013",
+   "pid": "aozora",
+   "pages": [],
+   "no": 9,
+   "maki": "",
+   "bu": "",
+   "dai": "紫天鵞絨",
+   "kotobagaki": "",
+   "author": "",
+   "text": "麦畑の萌黄天鵞絨芥子の花五月の空にそよ風のふく",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "芥子",
+     "r": "けし"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000014",
+   "pid": "aozora",
+   "pages": [],
+   "no": 10,
+   "maki": "",
+   "bu": "",
+   "dai": "紫天鵞絨",
+   "kotobagaki": "",
+   "author": "",
+   "text": "五月来ぬわすれな草もわが恋も今しほのかににほひづるらむ",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000015",
+   "pid": "aozora",
+   "pages": [],
+   "no": 11,
+   "maki": "",
+   "bu": "",
+   "dai": "紫天鵞絨",
+   "kotobagaki": "",
+   "author": "",
+   "text": "刈麦のにほひに雲もうす黄なる野薔薇のかげの夏の日の恋",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000016",
+   "pid": "aozora",
+   "pages": [],
+   "no": 12,
+   "maki": "",
+   "bu": "",
+   "dai": "紫天鵞絨",
+   "kotobagaki": "",
+   "author": "",
+   "text": "うかれ女のうすき恋よりかきつばたうす紫に匂ひそめけむ",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000017",
+   "pid": "aozora",
+   "pages": [],
+   "no": 13,
+   "maki": "",
+   "bu": "",
+   "dai": "桐　（To Signorina Y. Y.）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "君をみていくとせかへしかくてまた桐の花さく日とはなりける",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000018",
+   "pid": "aozora",
+   "pages": [],
+   "no": 14,
+   "maki": "",
+   "bu": "",
+   "dai": "桐　（To Signorina Y. Y.）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "君とふとかよひなれにしあけくれをいくたびふみし落椿ぞも",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000019",
+   "pid": "aozora",
+   "pages": [],
+   "no": 15,
+   "maki": "",
+   "bu": "",
+   "dai": "桐　（To Signorina Y. Y.）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "広重のふるき版画のてざはりもわすれがたかり君とみればか",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000020",
+   "pid": "aozora",
+   "pages": [],
+   "no": 16,
+   "maki": "",
+   "bu": "",
+   "dai": "桐　（To Signorina Y. Y.）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "いつとなくいとけなき日のかなしみをわれにおしへし桐の花はも",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000021",
+   "pid": "aozora",
+   "pages": [],
+   "no": 17,
+   "maki": "",
+   "bu": "",
+   "dai": "桐　（To Signorina Y. Y.）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "病室のまどにかひたる紅き鳥しきりになきて君おもはする",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000022",
+   "pid": "aozora",
+   "pages": [],
+   "no": 18,
+   "maki": "",
+   "bu": "",
+   "dai": "桐　（To Signorina Y. Y.）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "夕さればあたごホテルも灯ともしぬわがかなしみをめざまさむとて",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000023",
+   "pid": "aozora",
+   "pages": [],
+   "no": 19,
+   "maki": "",
+   "bu": "",
+   "dai": "桐　（To Signorina Y. Y.）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "草いろの帷のかげに灯ともしてなみだする子よ何をおもへる",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "帷",
+     "r": "とばり"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000024",
+   "pid": "aozora",
+   "pages": [],
+   "no": 20,
+   "maki": "",
+   "bu": "",
+   "dai": "桐　（To Signorina Y. Y.）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "くすり香もつめたくしむは病室の窓にさきたる洎芙藍の花",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "洎芙藍",
+     "r": "サフラン"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000025",
+   "pid": "aozora",
+   "pages": [],
+   "no": 21,
+   "maki": "",
+   "bu": "",
+   "dai": "桐　（To Signorina Y. Y.）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "青チヨオク ADIEU と壁にかきすてゝ出でゆきし子のゆくゑしらずも",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000026",
+   "pid": "aozora",
+   "pages": [],
+   "no": 22,
+   "maki": "",
+   "bu": "",
+   "dai": "桐　（To Signorina Y. Y.）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "その日さりて消息もなくなりにたる風騒の子をとがめたまひそ",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "風騒",
+     "r": "ふうそう"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000027",
+   "pid": "aozora",
+   "pages": [],
+   "no": 23,
+   "maki": "",
+   "bu": "",
+   "dai": "桐　（To Signorina Y. Y.）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "いととほき花桐の香のそことなくおとづれくるをいかにせましや",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000028",
+   "pid": "aozora",
+   "pages": [],
+   "no": null,
+   "maki": "",
+   "bu": "",
+   "dai": "桐　（To Signorina Y. Y.）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "（四・九・一四）",
+   "sachu": "",
+   "poems": [],
+   "jo": true
+  },
+  {
+   "id": "akutagawa-kashu-000029",
+   "pid": "aozora",
+   "pages": [],
+   "no": 24,
+   "maki": "",
+   "bu": "",
+   "dai": "薔薇",
+   "kotobagaki": "",
+   "author": "",
+   "text": "すがれたる薔薇をまきておくるこそふさはしからむ恋の逮夜は",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "薔薇",
+     "r": "さうび"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000030",
+   "pid": "aozora",
+   "pages": [],
+   "no": 25,
+   "maki": "",
+   "bu": "",
+   "dai": "薔薇",
+   "kotobagaki": "",
+   "author": "",
+   "text": "香料をふりそゝぎたるふし床より恋の柩にしくものはなし",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000031",
+   "pid": "aozora",
+   "pages": [],
+   "no": 26,
+   "maki": "",
+   "bu": "",
+   "dai": "薔薇",
+   "kotobagaki": "",
+   "author": "",
+   "text": "にほひよき絹の小枕薔薇色の羽ねぶとんもてきづかれし墓",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "小枕",
+     "r": "クツサン"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000032",
+   "pid": "aozora",
+   "pages": [],
+   "no": 27,
+   "maki": "",
+   "bu": "",
+   "dai": "薔薇",
+   "kotobagaki": "",
+   "author": "",
+   "text": "夜あくれば行路の人となりぬべきわれらぞさはな泣きそ女よ",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000033",
+   "pid": "aozora",
+   "pages": [],
+   "no": 28,
+   "maki": "",
+   "bu": "",
+   "dai": "薔薇",
+   "kotobagaki": "",
+   "author": "",
+   "text": "其夜より娼婦の如くなまめける人となりしをいとふのみかは",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000034",
+   "pid": "aozora",
+   "pages": [],
+   "no": 29,
+   "maki": "",
+   "bu": "",
+   "dai": "薔薇",
+   "kotobagaki": "",
+   "author": "",
+   "text": "わが足に膏そゝがむ人もがなそを黒髪にぬぐふ子もがな",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "膏",
+     "r": "あぶら"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000035",
+   "pid": "aozora",
+   "pages": [],
+   "no": null,
+   "maki": "",
+   "bu": "",
+   "dai": "薔薇",
+   "kotobagaki": "",
+   "author": "",
+   "text": "（寺院にて三首）",
+   "sachu": "",
+   "poems": [],
+   "jo": true
+  },
+  {
+   "id": "akutagawa-kashu-000036",
+   "pid": "aozora",
+   "pages": [],
+   "no": 30,
+   "maki": "",
+   "bu": "",
+   "dai": "薔薇",
+   "kotobagaki": "",
+   "author": "",
+   "text": "ほのぐらきわがたましひの黄昏をかすかにともる黄蝋もあり",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000037",
+   "pid": "aozora",
+   "pages": [],
+   "no": 31,
+   "maki": "",
+   "bu": "",
+   "dai": "薔薇",
+   "kotobagaki": "",
+   "author": "",
+   "text": "うなだれて白夜の市をあゆむ時聖金曜の鐘のなる時",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000038",
+   "pid": "aozora",
+   "pages": [],
+   "no": 32,
+   "maki": "",
+   "bu": "",
+   "dai": "薔薇",
+   "kotobagaki": "",
+   "author": "",
+   "text": "ほのかなる麝香の風のわれにふく紅燈集の中の国より",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "麝香",
+     "r": "じやかう"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000039",
+   "pid": "aozora",
+   "pages": [],
+   "no": 33,
+   "maki": "",
+   "bu": "",
+   "dai": "薔薇",
+   "kotobagaki": "",
+   "author": "",
+   "text": "かりそめの涙なれどもよりそひて泣けばぞ恋のごとくかなしき",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000040",
+   "pid": "aozora",
+   "pages": [],
+   "no": 34,
+   "maki": "",
+   "bu": "",
+   "dai": "薔薇",
+   "kotobagaki": "",
+   "author": "",
+   "text": "うす黄なる寝台の幕のものうくもゆらげるまゝに秋は来にけむ",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000041",
+   "pid": "aozora",
+   "pages": [],
+   "no": 35,
+   "maki": "",
+   "bu": "",
+   "dai": "薔薇",
+   "kotobagaki": "",
+   "author": "",
+   "text": "薔薇よさはにほひな出でそあかつきの薄らあかりに泣く女あり",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000042",
+   "pid": "aozora",
+   "pages": [],
+   "no": null,
+   "maki": "",
+   "bu": "",
+   "dai": "薔薇",
+   "kotobagaki": "",
+   "author": "",
+   "text": "（九・六・一四）",
+   "sachu": "",
+   "poems": [],
+   "jo": true
+  },
+  {
+   "id": "akutagawa-kashu-000043",
+   "pid": "aozora",
+   "pages": [],
+   "no": 36,
+   "maki": "",
+   "bu": "",
+   "dai": "客中恋",
+   "kotobagaki": "",
+   "author": "",
+   "text": "初夏の都大路の夕あかりふたゝび君とゆくよしもがな",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000044",
+   "pid": "aozora",
+   "pages": [],
+   "no": 37,
+   "maki": "",
+   "bu": "",
+   "dai": "客中恋",
+   "kotobagaki": "",
+   "author": "",
+   "text": "海は今青き眶をしばたゝき静に夜を待てるならじか",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000045",
+   "pid": "aozora",
+   "pages": [],
+   "no": 38,
+   "maki": "",
+   "bu": "",
+   "dai": "客中恋",
+   "kotobagaki": "",
+   "author": "",
+   "text": "君が家の緋の房長き燈籠も今かほのかに灯しするらむ",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000046",
+   "pid": "aozora",
+   "pages": [],
+   "no": 39,
+   "maki": "",
+   "bu": "",
+   "dai": "客中恋",
+   "kotobagaki": "",
+   "author": "",
+   "text": "都こそかゝる夕はしのばるれ愛宕ほてるも灯をやともすと",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000047",
+   "pid": "aozora",
+   "pages": [],
+   "no": 40,
+   "maki": "",
+   "bu": "",
+   "dai": "客中恋",
+   "kotobagaki": "",
+   "author": "",
+   "text": "黒船のとほき灯にさへ若人は涙落しぬ恋の如くに",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000048",
+   "pid": "aozora",
+   "pages": [],
+   "no": 41,
+   "maki": "",
+   "bu": "",
+   "dai": "客中恋",
+   "kotobagaki": "",
+   "author": "",
+   "text": "幾山河さすらふよりもかなしきは都大路をひとり行くこと",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000049",
+   "pid": "aozora",
+   "pages": [],
+   "no": 42,
+   "maki": "",
+   "bu": "",
+   "dai": "客中恋",
+   "kotobagaki": "",
+   "author": "",
+   "text": "憂しや恋ろまんちつくの少年は日ねもすひとり涙流すも",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000050",
+   "pid": "aozora",
+   "pages": [],
+   "no": 43,
+   "maki": "",
+   "bu": "",
+   "dai": "客中恋",
+   "kotobagaki": "",
+   "author": "",
+   "text": "かなしみは君がしめたる其宵の印度更紗の帯よりや来し",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "印度更紗",
+     "r": "いんどさらさ"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000051",
+   "pid": "aozora",
+   "pages": [],
+   "no": 44,
+   "maki": "",
+   "bu": "",
+   "dai": "客中恋",
+   "kotobagaki": "",
+   "author": "",
+   "text": "二日月君が小指の爪よりもほのかにさすはあはれなるかな",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000052",
+   "pid": "aozora",
+   "pages": [],
+   "no": 45,
+   "maki": "",
+   "bu": "",
+   "dai": "客中恋",
+   "kotobagaki": "",
+   "author": "",
+   "text": "何をかもさは歎くらむ旅人よ蜜柑畑の棚によりつゝ",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000053",
+   "pid": "aozora",
+   "pages": [],
+   "no": 46,
+   "maki": "",
+   "bu": "",
+   "dai": "客中恋",
+   "kotobagaki": "",
+   "author": "",
+   "text": "ともしびも雨にぬれたる甃石も君送る夜はあはれふかゝり",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "甃石",
+     "r": "しきいし"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000054",
+   "pid": "aozora",
+   "pages": [],
+   "no": 47,
+   "maki": "",
+   "bu": "",
+   "dai": "客中恋",
+   "kotobagaki": "",
+   "author": "",
+   "text": "ときすてし絽の夏帯の水あさぎなまめくまゝに夏や往にけむ",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000055",
+   "pid": "aozora",
+   "pages": [],
+   "no": null,
+   "maki": "",
+   "bu": "",
+   "dai": "客中恋",
+   "kotobagaki": "",
+   "author": "",
+   "text": "（Ⅷ Ⅺ ⅩⅣ）",
+   "sachu": "",
+   "poems": [],
+   "jo": true
+  },
+  {
+   "id": "akutagawa-kashu-000056",
+   "pid": "aozora",
+   "pages": [],
+   "no": 48,
+   "maki": "",
+   "bu": "",
+   "dai": "若人　（旋頭歌）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "うら若き都人こそかなしかりけれ。失ひし夢を求むと市を歩める。",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "市",
+     "r": "まち"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000057",
+   "pid": "aozora",
+   "pages": [],
+   "no": 49,
+   "maki": "",
+   "bu": "",
+   "dai": "若人　（旋頭歌）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "橡の花もひそかにさけるならじか。夢未多かりし日を思ひ出でよと。",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "橡",
+     "r": "マロニエ"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000058",
+   "pid": "aozora",
+   "pages": [],
+   "no": 50,
+   "maki": "",
+   "bu": "",
+   "dai": "若人　（旋頭歌）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "たはれ女のうつゝ無げにも青みたる眼か。かはたれの空に生まるゝ二日の月か。",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000059",
+   "pid": "aozora",
+   "pages": [],
+   "no": 51,
+   "maki": "",
+   "bu": "",
+   "dai": "若人　（旋頭歌）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "しのびかに黒髪の子の泣く音きこゆる。初恋のありとも見えぬ薄ら明りに。",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000060",
+   "pid": "aozora",
+   "pages": [],
+   "no": 52,
+   "maki": "",
+   "bu": "",
+   "dai": "若人　（旋頭歌）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "さばかりにおもはゆげにもいらへ給ひそ。緋の房の長き団扇にかくれ給ひそ。",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000061",
+   "pid": "aozora",
+   "pages": [],
+   "no": 53,
+   "maki": "",
+   "bu": "",
+   "dai": "若人　（旋頭歌）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "なつかしき人形町の二日月はも。若う人の涙を誘ふ二日月はも。",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000062",
+   "pid": "aozora",
+   "pages": [],
+   "no": 54,
+   "maki": "",
+   "bu": "",
+   "dai": "若人　（旋頭歌）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "いとせめて泣くべく人を恋ひもこそすれ。黄蝋の涙おとすと燃ゆる如くに。",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000063",
+   "pid": "aozora",
+   "pages": [],
+   "no": 55,
+   "maki": "",
+   "bu": "",
+   "dai": "若人　（旋頭歌）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "湯沸器の湯気もほのかにもの思ふらし。我友の西鶴めきし恋語りより。",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "湯沸器",
+     "r": "サモワル"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000064",
+   "pid": "aozora",
+   "pages": [],
+   "no": null,
+   "maki": "",
+   "bu": "",
+   "dai": "若人　（旋頭歌）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "（Ｋに）",
+   "sachu": "",
+   "poems": [],
+   "jo": true
+  },
+  {
+   "id": "akutagawa-kashu-000065",
+   "pid": "aozora",
+   "pages": [],
+   "no": 56,
+   "maki": "",
+   "bu": "",
+   "dai": "若人　（旋頭歌）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "ほゝけたる花ふり落す大川楊。水にしも恋やするらむ大川楊。",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "大川楊",
+     "r": "おほかはやなぎ"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000066",
+   "pid": "aozora",
+   "pages": [],
+   "no": 57,
+   "maki": "",
+   "bu": "",
+   "dai": "若人　（旋頭歌）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "香油よりつめたき雨にひたもぬれつゝ。たそがれの銀座通をゆくは誰が子ぞ。",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000067",
+   "pid": "aozora",
+   "pages": [],
+   "no": 58,
+   "maki": "",
+   "bu": "",
+   "dai": "若人　（旋頭歌）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "恋すてふ戯れすなる若き道化は。かりそめの涙おとすを常とするかも。",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000068",
+   "pid": "aozora",
+   "pages": [],
+   "no": 59,
+   "maki": "",
+   "bu": "",
+   "dai": "若人　（旋頭歌）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "何時となく恋もものうくなりにけらしな。移り香の（憂しや）つめたくなりまさる如。",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000069",
+   "pid": "aozora",
+   "pages": [],
+   "no": null,
+   "maki": "",
+   "bu": "",
+   "dai": "若人　（旋頭歌）",
+   "kotobagaki": "",
+   "author": "",
+   "text": "（Ⅸ ⅩⅤ ⅩⅣ）",
+   "sachu": "",
+   "poems": [],
+   "jo": true
+  },
+  {
+   "id": "akutagawa-kashu-000070",
+   "pid": "aozora",
+   "pages": [],
+   "no": 60,
+   "maki": "",
+   "bu": "",
+   "dai": "砂上遅日",
+   "kotobagaki": "",
+   "author": "",
+   "text": "うつゝなきまひるのうみは砂のむた雲母のごとくまばゆくもあるか",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "雲母",
+     "r": "きらゝ"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000071",
+   "pid": "aozora",
+   "pages": [],
+   "no": 61,
+   "maki": "",
+   "bu": "",
+   "dai": "砂上遅日",
+   "kotobagaki": "",
+   "author": "",
+   "text": "八百日ゆく遠の渚は銀泥の水ぬるませて日にかゞやくも",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "銀泥",
+     "r": "ぎんでい"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000072",
+   "pid": "aozora",
+   "pages": [],
+   "no": 62,
+   "maki": "",
+   "bu": "",
+   "dai": "砂上遅日",
+   "kotobagaki": "",
+   "author": "",
+   "text": "きらゝかにこゝだ身動ぐいさゝ波砂に消なむとするいさゝ波",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "身動",
+     "r": "みぢろ"
+    },
+    {
+     "a": "消",
+     "r": "け"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000073",
+   "pid": "aozora",
+   "pages": [],
+   "no": 63,
+   "maki": "",
+   "bu": "",
+   "dai": "砂上遅日",
+   "kotobagaki": "",
+   "author": "",
+   "text": "いさゝ波生れも出でねと高天ゆ光はちゞにふれり光は",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "生",
+     "r": "あ"
+    },
+    {
+     "a": "高天",
+     "r": "たかあめ"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000074",
+   "pid": "aozora",
+   "pages": [],
+   "no": 64,
+   "maki": "",
+   "bu": "",
+   "dai": "砂上遅日",
+   "kotobagaki": "",
+   "author": "",
+   "text": "光輪は空にきはなしその空の下につどへる蜑少女はも",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "光輪",
+     "r": "くわうりん"
+    },
+    {
+     "a": "蜑",
+     "r": "あま"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000075",
+   "pid": "aozora",
+   "pages": [],
+   "no": 65,
+   "maki": "",
+   "bu": "",
+   "dai": "砂上遅日",
+   "kotobagaki": "",
+   "author": "",
+   "text": "むらがれる海女らことごと恥なしと空はもだしてかゞやけるかも",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "海女",
+     "r": "あま"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000076",
+   "pid": "aozora",
+   "pages": [],
+   "no": 66,
+   "maki": "",
+   "bu": "",
+   "dai": "砂上遅日",
+   "kotobagaki": "",
+   "author": "",
+   "text": "うつそみの女人眠るとまかゞよふ巨海は息をひそむらむかも",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "巨海",
+     "r": "こかい"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000077",
+   "pid": "aozora",
+   "pages": [],
+   "no": 67,
+   "maki": "",
+   "bu": "",
+   "dai": "砂上遅日",
+   "kotobagaki": "",
+   "author": "",
+   "text": "荘厳の光の下にまどろめる女人の乳こそくろみたりしか",
+   "sachu": "",
+   "poems": [],
+   "ruby": [
+    {
+     "a": "荘厳",
+     "r": "しやうごん"
+    }
+   ]
+  },
+  {
+   "id": "akutagawa-kashu-000078",
+   "pid": "aozora",
+   "pages": [],
+   "no": 68,
+   "maki": "",
+   "bu": "",
+   "dai": "砂上遅日",
+   "kotobagaki": "",
+   "author": "",
+   "text": "いさゝ波かゞよふきはみはろばろと弘法麦の葉は照りゆらぎ",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000079",
+   "pid": "aozora",
+   "pages": [],
+   "no": 69,
+   "maki": "",
+   "bu": "",
+   "dai": "砂上遅日",
+   "kotobagaki": "",
+   "author": "",
+   "text": "きらゝ雲むかぶすきはみはろばろと弘法麦の葉は照りゆらぎ",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000080",
+   "pid": "aozora",
+   "pages": [],
+   "no": 70,
+   "maki": "",
+   "bu": "",
+   "dai": "砂上遅日",
+   "kotobagaki": "",
+   "author": "",
+   "text": "雲の影おつるすなはちふかぶかと弘法麦は青みふすかも",
+   "sachu": "",
+   "poems": []
+  },
+  {
+   "id": "akutagawa-kashu-000081",
+   "pid": "aozora",
+   "pages": [],
+   "no": 71,
+   "maki": "",
+   "bu": "",
+   "dai": "砂上遅日",
+   "kotobagaki": "",
+   "author": "",
+   "text": "雲の影さかるすなはちはろばろと弘法麦の葉は照りゆらぎ",
+   "sachu": "",
+   "poems": []
+  }
+ ],
+ "poems": [],
+ "catalog": {
+  "work_id": "akutagawa-kashu",
+  "work": "芥川竜之介歌集",
+  "yomi": "あくたがわりゅうのすけかしゅう",
+  "category": "近代歌集",
+  "era": "大正時代",
+  "author": "芥川竜之介",
+  "kind": "kashu",
+  "blocks": 81,
+  "chars": 2027,
+  "poems": 71,
+  "yaku": 0,
+  "editions": 1,
+  "updated": "2026-11-21",
+  "updated_at": "2026-11-21T19:18:35+09:00"
+ }
+}
