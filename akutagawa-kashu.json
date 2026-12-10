@@ -32,36 +32,6 @@
  },
  "blocks": [
   {
-   "id": "akutagawa-kashu-000001",
-   "pid": "aozora",
-   "pages": [],
-   "no": null,
-   "maki": "",
-   "bu": "",
-   "dai": "",
-   "kotobagaki": "",
-   "author": "",
-   "text": "目次",
-   "sachu": "",
-   "poems": [],
-   "jo": true
-  },
-  {
-   "id": "akutagawa-kashu-000002",
-   "pid": "aozora",
-   "pages": [],
-   "no": null,
-   "maki": "",
-   "bu": "",
-   "dai": "",
-   "kotobagaki": "",
-   "author": "",
-   "text": "紫天鵞絨／桐／薔薇／客中恋／若人／砂上遅日",
-   "sachu": "",
-   "poems": [],
-   "jo": true
-  },
-  {
    "id": "akutagawa-kashu-000003",
    "pid": "aozora",
    "pages": [],
