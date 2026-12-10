@@ -23,11 +23,13 @@
    "url": "https://www.aozora.gr.jp/cards/000879/card178.html"
   }
  ],
- "status": "未校正",
+ "status": "下校正済み",
  "license": {
   "text": "CC0 1.0"
  },
- "translation": null,
+ "translation": {
+  "count": 81
+ },
  "blocks": [
   {
    "id": "akutagawa-kashu-000001",
@@ -1348,7 +1350,7 @@
   "blocks": 81,
   "chars": 2027,
   "poems": 71,
-  "yaku": 0,
+  "yaku": 81,
   "editions": 1,
   "updated": "2026-11-21",
   "updated_at": "2026-11-21T19:18:35+09:00"
